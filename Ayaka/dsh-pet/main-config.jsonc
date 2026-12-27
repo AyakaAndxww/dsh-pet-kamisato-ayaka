@@ -1,0 +1,23 @@
+{
+  "pets": [
+    {
+      "id": "main",
+      "name": "默认桌宠",
+      "size": 386,
+      "balanceEnabled": false,
+      "whisperEnabled": false,
+      "workStatusEnabled": true,
+      "fixedEnabled": false,
+      "display": "none",
+      "position": {
+        "corner": "bottom-right",
+        "marginX": 20,
+        "marginY": 36
+      }
+    }
+  ],
+  "clickSoundEnabled": false,
+  "trayEnabled": true,
+  "confineToScreen": true,
+  "notificationsEnabled": false
+}

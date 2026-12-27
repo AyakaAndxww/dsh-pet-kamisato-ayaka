@@ -1,0 +1,14 @@
+﻿神里绫华  ·  白鹭之舞
+Windows 桌宠  /  适配本机 dsh-pet 0.4.11
+
+双击「启动神里绫华.cmd」，绫华会从桌面左下方出现。若使用压缩包，先将整个文件夹解压到本地，启动文件和 Ayaka 文件夹需放在一起。本机已有所需的 Python、Node.js、Electron 和 dsh-pet。独立启动无需打开 DeepSeek Harness，也可同时运行未花。
+
+鼠标左键单击，绫华会掩扇浅笑、挥手、轻跳或托起雪花。拖拽能移动她，快速松手可以抛出。右键可点播动作、调整大小、进入睡眠。选择右键菜单中的「白鹭之舞」可找到霜华扇舞和冰晶之舞。「神里屋敷」中有茶点、文书和行礼，「与你同游」中有花火庆典等。
+需要完全关闭时，使用对应的 dsh-pet 系统托盘菜单退出。独立版设置保存在 %LOCALAPPDATA%\StarPostDSHPet\instances\KamisatoAyaka-v1 中，未开启自动语音、AI 请求或开机自启。聊天服务需另行配置。
+
+可选的 Harness 安装
+需要接收 Harness 会话状态时，先退出独立版绫华，再运行「将绫华安装到Harness.cmd」。确认后，请重启 DeepSeek Harness 并启用 dsh-pet。避免同时运行两份绫华。安装器仅新增 %USERPROFILE%\.dsh\dsh-pet\pet 下的 kamisatoayaka-animation、kamisatoayaka-character.png 和 kamisatoayaka-config.json。不会覆盖同名内容。卸载时先退出 Harness，再移出这三项即可。
+
+素材说明
+这版以新提供的透明全身图制作。待机时绫华手持垂扇，银蓝马尾随动作轻摆。24 段透明 VP9 WebM 动画使用 640 × 360 分辨率，每秒 24 帧。动作按头部、眼睛、手臂、马尾、裙摆和腿部分层制作，抬扇、表情和部分道具补绘。原图右下角的文字未出现在角色和动作中。
+透明立绘位于 Ayaka\dsh-pet\pet\kamisatoayaka-character.png，分辨率为 1280 × 1280。为兼容原文件名，SVG 内嵌同一幅透明 PNG，放大时以 PNG 的清晰度为限。

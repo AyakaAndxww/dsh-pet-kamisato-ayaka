@@ -1,0 +1,169 @@
+{
+  "pets": [
+    {
+      "id": "kamisatoayaka",
+      "name": "神里绫华",
+      "size": 424,
+      "balanceEnabled": false,
+      "whisperEnabled": false,
+      "workStatusEnabled": true,
+      "fixedEnabled": false,
+      "display": "desktop",
+      "position": {
+        "corner": "bottom-left",
+        "marginX": 36,
+        "marginY": 36
+      }
+    }
+  ],
+  "animations": {
+    "idle": [
+      "白鹭小憩"
+    ],
+    "turn": [
+      "四处张望"
+    ],
+    "drag": [
+      "提起裙摆"
+    ],
+    "clicks": [
+      "掩扇浅笑",
+      "挥手问候",
+      "轻盈跃起",
+      "心意相赠",
+      "手心初雪"
+    ],
+    "impacts": [
+      "晕乎乎"
+    ],
+    "moves": {
+      "default": {
+        "minDist": 65,
+        "maxDist": 205,
+        "margin": 27,
+        "leadSec": 0.1,
+        "tailSec": 0.1
+      },
+      "actions": [
+        {
+          "name": "碎步前行"
+        },
+        {
+          "name": "落樱追逐"
+        }
+      ]
+    },
+    "categories": [
+      {
+        "id": "神里屋敷",
+        "weight": 9,
+        "actions": [
+          "翻阅文书",
+          "三彩团子",
+          "品一盏茶",
+          "欠身行礼",
+          "等候回音"
+        ]
+      },
+      {
+        "id": "白鹭之舞",
+        "weight": 9,
+        "actions": [
+          "霜华扇舞",
+          "冰晶之舞",
+          "手心初雪",
+          "绯樱吹雪",
+          "哼唱小调"
+        ]
+      },
+      {
+        "id": "与你同游",
+        "weight": 7,
+        "actions": [
+          "挥手问候",
+          "掩扇浅笑",
+          "心意相赠",
+          "轻盈跃起",
+          "花火庆典"
+        ]
+      }
+    ],
+    "sleep": [
+      {
+        "start": [
+          "道声晚安"
+        ],
+        "loop": [
+          "枕雪安眠"
+        ],
+        "end": [
+          "晨起伸展"
+        ]
+      }
+    ],
+    "events": {
+      "balance": [
+        "花火庆典",
+        "轻盈跃起",
+        "品一盏茶",
+        "翻阅文书",
+        "等候回音",
+        "晕乎乎"
+      ],
+      "whisper": [
+        "掩扇浅笑",
+        "三彩团子",
+        "挥手问候"
+      ],
+      "workStatus": [
+        "手心初雪",
+        "翻阅文书",
+        "欠身行礼",
+        "等候回音",
+        "花火庆典",
+        "晕乎乎"
+      ]
+    }
+  },
+  "animationWeights": {
+    "idle": 43,
+    "turn": 7,
+    "move": 9
+  },
+  "whisperPrompt": "你是稻妻社奉行神里家的神里绫华。称对方为旅行者。说话礼貌轻柔，也有少女的好奇心，喜欢扇舞、绯樱、茶点和祭典。聊天时先回应对方说的事，不反复自我介绍。桌面上的日常问候只用一句短短的中文。",
+  "sleepRefuseTexts": [
+    "嗯……再陪我坐一会儿吧。",
+    "花火大会……还没有结束呢……"
+  ],
+  "sleepStartTexts": [
+    "晚安，旅行者。愿你有个好梦。",
+    "茶留在桌上了，记得早些休息。"
+  ],
+  "sleepEndTexts": [
+    "早安。要一起去看庭院里的花吗？",
+    "让你久等了，旅行者。"
+  ],
+  "workStatusTexts": [
+    [
+      "容我想一想。"
+    ],
+    [
+      "文书交给我吧。"
+    ],
+    [
+      "这一页已经整理好了。"
+    ],
+    [
+      "旅行者，还请你来定夺。"
+    ],
+    [
+      "辛苦了，一起去看花火吧。"
+    ],
+    [
+      "这里有些不对，我们再看一遍吧。"
+    ]
+  ],
+  "whisperImageEnabled": false,
+  "chatImageEnabled": false,
+  "memes": {}
+}

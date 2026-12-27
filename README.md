@@ -31,6 +31,8 @@
 
 ## 🚀 快速开始
 
+> 不想折腾环境？直接去 [Releases](../../releases/tag/v1.0.0) 下载 `ayaka-pet.exe`（单文件独立版，双击即用）。
+
 ### 方式一：独立运行
 
 1. 把整个仓库下载到本地（`Code → Download ZIP`，或 `git clone`）
@@ -106,7 +108,7 @@ cmd 会自动退回 PATH 里的 `pythonw.exe`；也可以直接运行 `python Ay
 可以，但请先退出独立版，避免同时跑两份绫华。
 
 **不想装 Python / Node / Electron？**
-到 [Releases](../../releases) 下载单文件 `神里绫华.exe`（约 167 MB，.NET Framework，解压即用）。
+到 [Releases](../../releases/tag/v1.0.0) 下载单文件 `ayaka-pet.exe`（约 167 MB，.NET Framework 4.x，双击即用）。也可以在同一个 Release 里下载打包好的 `ayaka-dsh-pet.zip`。
 
 ## 🙏 致谢
 
